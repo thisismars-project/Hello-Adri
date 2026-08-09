@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Have a good day, Adri!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ambient waves that live behind everything -->
+<div class="ocean-bg" aria-hidden="true">
+  <svg class="wave wave-back" viewBox="0 0 1600 200" preserveAspectRatio="none"><path d="M0,100 C 200,180 400,20 600,100 C 800,180 1000,20 1200,100 C 1400,180 1600,20 1800,100 L1800,200 L0,200 Z"/></svg>
+  <svg class="wave wave-front" viewBox="0 0 1600 200" preserveAspectRatio="none"><path d="M0,120 C 220,40 420,180 640,110 C 860,40 1060,180 1280,110 C 1500,40 1700,180 1900,110 L1900,200 L0,200 Z"/></svg>
+</div>
+
+<!-- GATE: play button screen -->
+<section id="gate" class="screen gate">
+  <div class="gate-inner">
+    <div class="compass" id="playBtn" role="button" tabindex="0" aria-label="Putar musik dan mulai">
+      <svg viewBox="0 0 120 120" class="compass-ring">
+        <circle cx="60" cy="60" r="54" />
+        <g class="compass-ticks">
+          <line x1="60" y1="6" x2="60" y2="16"/>
+          <line x1="60" y1="104" x2="60" y2="114"/>
+          <line x1="6" y1="60" x2="16" y2="60"/>
+          <line x1="104" y1="60" x2="114" y2="60"/>
+        </g>
+      </svg>
+      <span class="play-icon">&#9658;</span>
+    </div>
+    <p class="gate-label">Tekan untuk mulai</p>
+    <p class="gate-sub">ada sesuatu buat kamu, Kapten Adri.</p>
+  </div>
+</section>
+
+<audio id="bgm" src="backsound.mp3" loop preload="auto"></audio>
+<button id="muteBtn" class="mute-btn" aria-label="Mute/unmute musik" hidden>&#9834;</button>
+<button id="soundNudge" class="sound-nudge" hidden>&#128266; Tap buat nyalain musik</button>
+
+<!-- PAGE 1: greeting + quiz -->
+<main id="page1" class="screen page" hidden>
+  <div class="marquee-wrap" aria-label="Have a good day, Adri!">
+    <div class="marquee-track">
+      <span>Have a good day, Adri! &nbsp;&#9875;&nbsp; Have a good day, Adri! &nbsp;&#9875;&nbsp; </span>
+      <span aria-hidden="true">Have a good day, Adri! &nbsp;&#9875;&nbsp; Have a good day, Adri! &nbsp;&#9875;&nbsp; </span>
+    </div>
+  </div>
+
+  <div class="content-wrap">
+    <div class="card">
+      <span class="deco deco-1">&#9875;</span>
+      <span class="deco deco-2">&#127754;</span>
+      <span class="deco deco-3">&#11088;</span>
+      <p class="eyebrow">Sebelum berlayar</p>
+      <h1 class="quiz-title">Udah lama ga quiz geng! &#128064;</h1>
+      <p class="quiz-intro">Mari kita test dikit, seberapa level ingatan Bapak Adri. Yok yok yoook~</p>
+
+      <div class="quiz-list" id="quizList"><!-- injected by script.js --></div>
+
+      <button id="nextBtn" class="lanjut-btn" hidden>Lanjut ke halaman berikutnya &rarr;</button>
+    </div>
+  </div>
+</main>
+
+<!-- PAGE 2: love letter -->
+<main id="page2" class="screen page" hidden>
+  <div class="content-wrap">
+    <div class="letter">
+      <span class="deco deco-1">&#127752;</span>
+      <span class="deco deco-2">&#128155;</span>
+      <p class="stamp">&#9875; Banda Neira &bull; besok</p>
+      <p class="letter-text">
+        Hello, Adri! If you're reading this probably you will be on a ship to Banda Neira.
+        I hope you never feel lonely through all of your trips ke tempat-tempat yang jauh itu.
+        I hope the people around you are always kind and you always feel safe no matter how far
+        or unfamiliar the place is.
+      </p>
+      <p class="letter-text">
+        Just want to remind you (and make sure you do not forget) that Intul is still the same
+        person you asked to be your gf <span class="wkwk">(tp ga dijawab WKWK)</span> last November.
+        Def still love you the same, even a lot more.
+      </p>
+      <p class="letter-close">Have a nice trip and better days ahead mi amorrrr <span class="heart">&#10084;</span></p>
+      <p class="signature">— Intul</p>
+    </div>
+    <div class="ship-track" aria-hidden="true">
+      <svg class="ship" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 45 L80 45 L72 62 L28 62 Z" class="hull"/>
+        <line x1="50" y1="45" x2="50" y2="10" class="mast"/>
+        <path d="M50 12 L50 40 L74 40 Z" class="sail"/>
+        <path d="M50 14 L50 40 L30 38 Z" class="sail sail-back"/>
+      </svg>
+    </div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
