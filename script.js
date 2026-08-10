@@ -14,15 +14,15 @@ const QUIZ = [
     q: "Udah sampe part berapa Adri Effect yang ada di kamu, hayo!",
     options: [
       { label: "Satu", correct: false, feedback: "Inget-inget dulu hayooo" },
-      { label: "Tiga", correct: true, feedback: "Yeay! Betul" },
-      { label: "Empat", correct: false, feedback: "Hmm.. Salah nihhh" }
+      { label: "Tiga", correct: true, feedback: "Ih tau aja kamo" },
+      { label: "Empat", correct: false, feedback: "Kebanyakan bang, belum sampe empat hehe" }
     ]
   },
   {
     q: "Apa film pertama yang kita tonton together?",
     options: [
-      { label: "Glass Onion", correct: false, feedback: "Inget-inget dulu hayooo" },
-      { label: "Agak Laen", correct: true, feedback: "Yeay! Betul" },
+      { label: "Glass Onion", correct: false, feedback: "Tetooot! Salah" },
+      { label: "Agak Laen", correct: true, feedback: "Hihi betooool" },
       { label: "James Bond", correct: false, feedback: "Hmm.. Salah nihhh" }
     ]
   }
