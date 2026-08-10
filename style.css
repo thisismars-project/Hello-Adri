@@ -176,7 +176,7 @@ h1,h2{ font-family:var(--font-display); margin:0; }
 .letter .deco-1{ top:-16px; left:22px; transform:rotate(-10deg); font-size:26px; }
 .letter .deco-2{ top:-12px; right:22px; transform:rotate(12deg); font-size:24px; }
 .stamp{
-  font-family:var(--font-display); font-weight:700; font-size:13px;
+  font-family:var(--font-display); font-weight:700; font-size:24px;
   color:var(--teal); letter-spacing:0.03em; margin:0 0 20px;
 }
 .letter-text{ font-size:15.5px; line-height:1.75; font-weight:600; color:var(--ink-soft); margin:0 0 18px; }
