@@ -106,7 +106,7 @@ h1,h2{ font-family:var(--font-display); margin:0; }
   background:linear-gradient(90deg, var(--sun), var(--coral));
   padding:10px 0; box-shadow:0 4px 16px -6px rgba(10,60,60,0.3);
 }
-.marquee-track{ display:inline-block; animation:scroll-marquee 40s linear infinite; }
+.marquee-track{ display:inline-block; animation:scroll-marquee 50s linear infinite; }
 .marquee-track span{
   font-family:var(--font-display); font-weight:700;
   font-size:17px; color:var(--ink); padding-right:6px;
